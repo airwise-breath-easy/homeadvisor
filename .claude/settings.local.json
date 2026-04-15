@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc \"C:\\\\Users\\\\Crawford\\\\Downloads\\\\HomeBase_PRD_v1.0.docx\" -o /tmp/homebase_prd.md)",
+      "Bash(python -c ':*)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)"
+    ]
+  }
+}
